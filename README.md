@@ -4,6 +4,10 @@ Fully offline condition-monitoring system: a 3-axis accelerometer feeds a hand-i
 
 **Normal → Warning → Critical, classified in real time, entirely on a €5 chip.**
 
+![Test setup: ADXL345 accelerometer mounted on a USB fan, wired to a XIAO ESP32-S3 on a breadboard](docs/images/setup.jpeg)
+
+*The actual test rig: ADXL345 mounted on a USB fan neck, wired to a Seeed Studio XIAO ESP32-S3 on a breadboard. Tape applied to the fan blades creates reproducible imbalance states (Normal / Warning / Critical).*
+
 ## Why this exists
 
 Most "TinyML" tutorials stop at "run a pretrained model on a dev board." This project instead asks the engineering question: *what does it take to get a full sense → feature → classify → act pipeline running deterministically on resource-constrained hardware, using nothing but MicroPython?* The answer involved hand-implementing the neural network's forward pass with zero ML libraries — a deliberate constraint that guarantees fixed memory and runtime, which matters when you're deploying to hardware with kilobytes, not gigabytes, to spare.
@@ -98,7 +102,7 @@ README.md
 
 ## Related work
 
-This project's classifier and constraint reasoning feed directly into a broader decision framework for AI deployment architecture in robotics — see [edge-ai-decision-framework](../edge-ai-decision-framework), developed as part of a bachelor's thesis (grade 1.4) that extends this system alongside two further proof-of-concept implementations (real-time object detection on Hailo-8 NPU, offline LLM-based voice control).
+This project's classifier and constraint reasoning feed directly into a broader decision framework for AI deployment architecture in robotics, developed as part of a bachelor's thesis (grade 1.4) that extends this system alongside two further proof-of-concept implementations (real-time object detection on Hailo-8 NPU, offline LLM-based voice control). *(Framework repo link coming soon.)*
 
 ## License
 
