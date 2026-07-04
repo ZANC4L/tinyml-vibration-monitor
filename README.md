@@ -102,7 +102,7 @@ README.md
 
 ## Related work
 
-This project's classifier and constraint reasoning feed directly into a broader decision framework for AI deployment architecture in robotics, developed as part of a bachelor's thesis (grade 1.4) that extends this system alongside two further proof-of-concept implementations (real-time object detection on Hailo-8 NPU, offline LLM-based voice control). *(Framework repo link coming soon.)*
+This project's classifier and constraint reasoning feed directly into a broader decision framework for AI deployment architecture in robotics, developed as part of a bachelor's thesis (grade 1.4) that extends this system alongside two further proof-of-concept implementations (real-time object detection on Hailo-8 NPU, offline LLM-based voice control).
 
 ## License
 
